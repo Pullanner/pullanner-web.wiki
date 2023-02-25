@@ -1,6 +1,4 @@
-<h2>Commit Convention</h2>
 <h3>💬 Commit Type and Description</h3>
-
 
 Type | Description
 -- | --

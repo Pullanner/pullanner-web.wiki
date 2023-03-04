@@ -13,24 +13,24 @@
 - import문의 순서는 custom eslint rule에 따른다.
 
 ```tsx
-"import/order": [
-      "error",
+'import/order': [
+      'error',
       {
-        "groups": ["builtin", "external", "index", ["parent", "sibling"], "type"],
-        "pathGroups": [
+        groups: ['builtin', 'external', 'internal', 'parent', 'sibling', 'index', 'object', 'type'],
+        pathGroups: [
           {
-            "pattern": "react*",
-            "group": "external",
-            "position": "before"
-          }
+            pattern: '@/*',
+            group: 'internal',
+            position: 'after',
+          },
         ],
-        "newlines-between": "always",
-        "alphabetize": {
-          "order": "asc",
-          "caseInsensitive": true
-        }
-      }
-    ]
+        'newlines-between': 'always',
+        alphabetize: {
+          order: 'asc',
+          caseInsensitive: true,
+        },
+      },
+    ],
 ```
 
 ### export

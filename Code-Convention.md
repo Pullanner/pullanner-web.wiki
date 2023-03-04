@@ -1,6 +1,6 @@
-## JavaScript
+## 🔵 JavaScript
 
-### 🔵 JavaScript Version
+### JavaScript Version
 
 - ES6+를 사용한다.
 
